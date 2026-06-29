@@ -1,0 +1,6 @@
+<?php
+$MESS['DEMO_SIMPLE_FILTER_QUERY'] = 'Поиск';
+$MESS['DEMO_SIMPLE_FILTER_PRICE_FROM'] = 'Цена от';
+$MESS['DEMO_SIMPLE_FILTER_PRICE_TO'] = 'Цена до';
+$MESS['DEMO_SIMPLE_FILTER_AVAILABLE'] = 'Только в наличии';
+$MESS['DEMO_SIMPLE_FILTER_SUBMIT'] = 'Показать';

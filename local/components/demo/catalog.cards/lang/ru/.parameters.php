@@ -1,0 +1,4 @@
+<?php
+$MESS['DEMO_CATALOG_CARDS_IBLOCK_ID'] = 'ID инфоблока';
+$MESS['DEMO_CATALOG_CARDS_SECTION_ID'] = 'ID раздела';
+$MESS['DEMO_CATALOG_CARDS_ELEMENT_COUNT'] = 'Количество элементов';

@@ -1,0 +1,8 @@
+<?php
+$MESS['DEMO_AJAX_FEEDBACK_FIELD_NAME'] = 'Имя';
+$MESS['DEMO_AJAX_FEEDBACK_FIELD_PHONE'] = 'Телефон';
+$MESS['DEMO_AJAX_FEEDBACK_FIELD_EMAIL'] = 'Email';
+$MESS['DEMO_AJAX_FEEDBACK_FIELD_MESSAGE'] = 'Сообщение';
+$MESS['DEMO_AJAX_FEEDBACK_CONSENT'] = 'Согласен на обработку персональных данных';
+$MESS['DEMO_AJAX_FEEDBACK_POLICY'] = 'политика';
+$MESS['DEMO_AJAX_FEEDBACK_SUBMIT'] = 'Отправить';
